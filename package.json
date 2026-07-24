@@ -1,0 +1,7 @@
+{
+  "name": "shleek-test-site",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server ${PORT:-8080}"
+  }
+}
